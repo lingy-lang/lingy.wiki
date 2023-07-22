@@ -1,4 +1,4 @@
-### Welcome to the Lingy Wiki!
+**Welcome to the Lingy Wiki!**
 
 Main Topics:
 
