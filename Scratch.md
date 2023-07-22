@@ -1,4 +1,4 @@
-* [ ] Foo
+* [x] Foo
   <!--details><summary/>
 
     ```
@@ -10,6 +10,6 @@
 * [ ] Bar
   <details><summary/>
 
-  * holy
+  * [ ] holy
   * moly
   </details>
