@@ -1,3 +1,5 @@
+Checkboxes with expandable detail sections:
+
 * [x] Foo
   <!--details><summary/>
 
