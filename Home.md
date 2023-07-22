@@ -1,6 +1,7 @@
-Welcome to the lingy wiki!
+### Welcome to the Lingy Wiki!
 
-Topics:
+Main Topics:
 
 * [[Lingy Overview]]
-* [[Lingy Status]]
+* [[Lingy RoadMap]]
+* [[Lingy History]]
